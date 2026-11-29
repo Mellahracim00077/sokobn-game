@@ -29,19 +29,19 @@ The main objective is to place all boxes on the targets while avoiding obstacles
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   git clone https://github.com/YOUR_USERNAME/sokoban-game.git
    ```
 
 2. Navigate to the project folder:
 
    ```bash
-   cd YOUR_REPOSITORY
+   cd SokobaN-game
    ```
 
 3. Run the game:
 
    ```bash
-   python main.py
+   python Sokoban-skeleton.py
    ```
 
 ## 🎯 Project Objectives
